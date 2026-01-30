@@ -1,6 +1,7 @@
 # Crypto API Dashboard
 
 A production-grade cryptocurrency API backend built with **Rust** and **Go**, featuring real-time price streaming via WebSocket, comprehensive market data, and advanced caching strategies.
+
 <img width="1335" height="715" alt="image" src="https://github.com/user-attachments/assets/74bf63e1-b516-4efc-a570-7da573f8b99b" />
 
 
